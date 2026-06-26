@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Spice Garden</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+
+        <div class="logo">
+            🍽 Spice Garden
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button class="dark-btn" onclick="toggleDarkMode()">
+            🌙
+        </button>
+
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="page-header">
+
+        <h1>Our Delicious Menu</h1>
+
+        <p>
+            Discover our most loved dishes
+        </p>
+
+    </section>
+
+    <!-- Search -->
+    <section class="menu-search">
+
+        <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search Food..."
+        onkeyup="searchFood()">
+
+    </section>
+
+    <!-- Categories -->
+    <section class="filters">
+
+        <button>biriyani</button>
+        <button>pizza</button>
+        <button>burger</button>
+        <button>dessert</button>
+
+    </section>
+
+    <!-- Food Cards -->
+    <section class="menu-container">
+
+        <!-- Card 1 -->
+        <div class="food-card">
+
+            <img src="images\biriyani.avif"
+                 alt="biriyani">
+
+            <h3>Chicken Biryani</h3>
+
+            <p class="rating">
+                ⭐⭐⭐⭐⭐
+            </p>
+
+            <p>
+                Authentic spicy chicken biryani.
+            </p>
+
+            <h4>₹250</h4>
+
+            <button class="order-btn">
+                Order Now
+            </button>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="food-card">
+
+            <img src="images\pizza.avif"
+                 alt="pizza">
+
+            <h3>Cheese Pizza</h3>
+
+            <p class="rating">
+                ⭐⭐⭐⭐⭐
+            </p>
+
+            <p>
+                Freshly baked cheesy pizza.
+            </p>
+
+            <h4>₹300</h4>
+
+            <button class="order-btn">
+                Order Now
+            </button>
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="food-card">
+
+            <img src="images\burger.jpeg"
+                 alt="burger">
+
+            <h3>Classic Burger</h3>
+
+            <p class="rating">
+                ⭐⭐⭐⭐☆
+            </p>
+
+            <p>
+                Juicy burger with fries.
+            </p>
+
+            <h4>₹180</h4>
+
+            <button class="order-btn">
+                Order Now
+            </button>
+
+        </div>
+
+        <!-- Card 4 -->
+        <div class="food-card">
+
+            <img src="images\dessert.avif"
+                 alt="dessert">
+
+            <h3>Chocolate Cake</h3>
+
+            <p class="rating">
+                ⭐⭐⭐⭐⭐
+            </p>
+
+            <p>
+                Rich chocolate layered cake.
+            </p>
+
+            <h4>₹150</h4>
+
+            <button class="order-btn">
+                Order Now
+            </button>
+
+        </div>
+
+        <!-- Card 5 -->
+        <div class="food-card">
+
+            <img src="images\pasta.jpeg"
+                 alt="pasta">
+
+            <h3>White Sauce Pasta</h3>
+
+            <p class="rating">
+                ⭐⭐⭐⭐⭐
+            </p>
+
+            <p>
+                Creamy Italian-style pasta.
+            </p>
+
+            <h4>₹220</h4>
+
+            <button class="order-btn">
+                Order Now
+            </button>
+
+        </div>
+
+        <!-- Card 6 -->
+        <div class="food-card">
+
+            <img src="images\fr.webp"
+                 alt="fr">
+
+            <h3>Fried Rice</h3>
+
+            <p class="rating">
+                ⭐⭐⭐⭐☆
+            </p>
+
+            <p>
+                Veg fried rice with sauces.
+            </p>
+
+            <h4>₹170</h4>
+
+            <button class="order-btn">
+                Order Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Special Offer -->
+    <section class="offer">
+
+        🎉 Buy 2 Main Courses & Get 1 Dessert Free!
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Spice Garden Restaurant</h3>
+
+        <p>
+            Delicious Food • Great Ambience • Fast Service
+        </p>
+
+        <p>
+            © 2026 All Rights Reserved
+        </p>
+
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="#" class="whatsapp-btn">
+        💬
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
